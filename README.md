@@ -43,21 +43,7 @@ A polished frontend-only finance dashboard built with **React**, **Vite**, **Tai
 - date-fns
 - Lucide React
 
-## Folder structure
 
-```bash
-src/
-  components/
-    charts/
-    insights/
-    layout/
-    transactions/
-    ui/
-  data/
-  pages/
-  store/
-  utils/
-```
 
 ## Setup instructions
 
@@ -118,6 +104,3 @@ This project can be deployed easily on:
 - The UI is designed to stay clean, responsive, and easy to explain in an evaluation.
 
 
-## Important setup note
-
-Run `npm install` inside the `finance-dashboard-ui` folder (the folder that contains `package.json`). If you extracted a zip, make sure you are not one level above it.
